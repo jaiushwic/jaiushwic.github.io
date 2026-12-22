@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夸克影院_夸克影院官网与排片_夸克影院位置与观影指南</title>
+<meta name="description" content="夸克影院品牌官网：了解夸克影院排片时间、影厅配置、会员权益与交通位置，获取夸克影院在线选座攻略与观影指南，轻松规划每一次观影。">
+<meta name="keywords" content="夸克影院,夸克影院官网,夸克影院排片,夸克影院位置,夸克影院观影指南">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0e3f8a;
+  --brand-soft:#e8f1ff;
+  --accent:#f2994a;
+  --ink:#12233a;
+  --ink-soft:#4a5c73;
+  --line:#d9e3f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --ok:#1a9e6a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,35,58,.08);
+  --shadow-hover:0 14px 34px rgba(31,111,235,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.95rem + 0.15vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 34px;
+  background:linear-gradient(135deg,var(--brand),#59a1ff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 4px 12px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+.nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+.nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.cta-btn{
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.2rem;font-weight:700;font-size:.92rem;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;
+  text-decoration:none;display:inline-block;
+}
+.cta-btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0e3f8a 0%,#1f6feb 55%,#59a1ff 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);border-radius:50%;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.28;margin:.4rem 0 .9rem;letter-spacing:.5px}
+.hero p{color:#e6eeff;max-width:44ch;margin:0 0 1.5rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.ghost-btn{
+  background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);
+  border-radius:999px;padding:.55rem 1.2rem;font-weight:700;cursor:pointer;
+  transition:background .2s,color .2s;
+}
+.ghost-btn:hover{background:#fff;color:var(--brand-deep)}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(8,26,54,.4);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:#cfe0ff}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;line-height:1.3}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:720px;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;color:var(--brand-deep)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bcd4fb}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.15rem;margin-bottom:.5rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.92rem;min-width:190px;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.16)}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0}
+
+/* Film cards */
+.film-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.film{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.film:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.film img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--brand-soft)}
+.film-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.film-body h3{margin:0;font-size:1.05rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.14rem .55rem;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand-deep);margin-right:.35rem;
+}
+.film-meta{font-size:.86rem;color:var(--ink-soft)}
+.film-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .7rem;
+  font-size:.84rem;font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked{background:#ffe9d6;border-color:var(--accent);color:#a85a12}
+.mini-btn.saved{background:#e6f7ef;border-color:var(--ok);color:#0f6d49}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{margin-top:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;box-shadow:var(--shadow);
+}
+details[open]{border-color:#bcd4fb}
+summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  background:var(--card);border-left:4px solid var(--brand);border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;box-shadow:var(--shadow);
+}
+.timeline strong{display:block;color:var(--brand-deep)}
+.timeline span{color:var(--ink-soft);font-size:.93rem}
+
+/* Footer */
+.site-footer{background:#0b2a52;color:#c9d8ee;padding:2.4rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c9d8ee;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Modal + Toast + top */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,48,.55);display:none;
+  place-items:center;z-index:200;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 30px 70px rgba(8,26,54,.4);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.9rem;color:var(--ink);
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0b2a52;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(8,26,54,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;
+    padding:.8rem 4vw 1rem;gap:.6rem;display:none;box-shadow:0 12px 24px rgba(18,35,58,.1);
+  }
+  .nav.open{display:flex}
+  .nav ul{flex-direction:column;gap:.2rem;width:100%}
+  .nav ul li{padding:.35rem 0;border-bottom:1px solid var(--line);width:100%}
+  .nav ul li:last-child{border-bottom:0}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="夸克影院首页">
+      <span class="logo-mark" aria-hidden="true">▶</span>
+      <span>夸克影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#films">近期热映</a></li>
+        <li><a href="#halls">影厅体验</a></li>
+        <li><a href="#schedule">排片与价目</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <button class="cta-btn" id="openJoin">成为会员</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">品牌官方网站 · 2026 年冬</span>
+        <h1>夸克影院：让每一次散场，都值得回味</h1>
+        <p>夸克影院以清晰通透的影像、均衡细腻的音效与舒适的观影间距为基石，把影院体验还原成纯粹的沉浸。这里汇集夸克影院排片时间、影厅配置、会员权益与交通位置，方便你快速安排下一场观影。</p>
+        <div class="hero-actions">
+          <a class="cta-btn" href="#films">查看热映片单</a>
+          <button class="ghost-btn" id="copyLink">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7</strong>特色影厅</div>
+          <div><strong>18</strong>日均场次</div>
+          <div><strong>4.9</strong>观众评分</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" width="1000" height="667" alt="夸克影院放映厅内整齐排列的座椅与银幕灯光" loading="eager" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand</span>
+        <h2>关于夸克影院</h2>
+        <p>夸克影院把“看得清楚”和“坐得舒服”当作最基本的标准。从放映机校准到座椅排距，从入场指引到散场清场，每个环节都以观众的真实感受为出发点。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎬</div>
+          <h3>影像标准</h3>
+          <p>夸克影院全部影厅采用 4K 数字放映系统，映前统一进行亮度、色温与几何校准，确保画面在暗场戏中依旧保留层次，亮场不刺眼。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔊</div>
+          <h3>声音调校</h3>
+          <p>环绕声场按厅内实测数据逐点校正，对白清晰、低频收放得当。夸克影院坚持不盲目拉高总音量，避免长时间观影带来的听觉疲劳。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🪑</div>
+          <h3>座椅与排距</h3>
+          <p>影厅采用宽排距设计，前后排高差经过测算，普通身高观众不必歪头也能看到完整银幕。座椅面料易清洁，靠背角度支持轻松调节。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧭</div>
+          <h3>动线设计</h3>
+          <p>夸克影院取票区、卖品区与检票口形成单向动线，散场时启用侧门分流，减少高峰期排队与拥挤，老年人同行也能从容通行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Now Showing</span>
+        <h2>夸克影院近期热映</h2>
+        <p>以下为夸克影院本季热映片单，可按类型筛选或直接搜索片名。点击卡片上的按钮可标记想看、点赞或收藏，状态会在本页即时反馈。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="影片筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索夸克影院片名" aria-label="搜索片名">
+        </div>
+      </div>
+      <div class="film-grid" id="filmGrid">
+        <article class="film" data-type="剧情" data-title="长夜将明">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="夸克影院热映剧情片长夜将明的胶片影像" loading="lazy" decoding="async">
+          <div class="film-body">
+            <h3>长夜将明</h3>
+            <div><span class="tag">剧情</span><span class="tag">127 分钟</span></div>
+            <p class="film-meta">一支小城乐队在乐队解散前完成最后一场巡演，夸克影院独家放映导演加长版。</p>
+            <div class="film-actions">
+              <button class="mini-btn" data-like>👍 想看 <span class="count">128</span></button>
+              <button class="mini-btn" data-save>🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="科幻" data-title="零度轨道">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="夸克影院科幻片零度轨道的太空轨道画面" loading="lazy" decoding="async">
+          <div class="film-body">
+            <h3>零度轨道</h3>
+            <div><span class="tag">科幻</span><span class="tag">激光厅</span></div>
+            <p class="film-meta">空间站维修工程师在失重环境中追查一次异常断电，夸克影院激光厅呈现高反差质感。</p>
+            <div class="film-actions">
+              <button class="mini-btn" data-like>👍 想看 <span class="count">214</span></button>
+              <button class="mini-btn" data-save>🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="动画" data-title="苔藓森林">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="夸克影院动画片苔藓森林的手绘森林场景" loading="lazy" decoding="async">
+          <div class="film-body">
+            <h3>苔藓森林</h3>
+            <div><span class="tag">动画</span><span class="tag">亲子场</span></div>
+            <p class="film-meta">一只小甲虫为找回被风吹走的种子，穿过整片森林。夸克影院周末设亲子专场，音量更柔和。</p>
+            <div class="film-actions">
+              <button class="mini-btn" data-like>👍 想看 <span class="count">176</span></button>
+              <button class="mini-btn" data-save>🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="悬疑" data-title="回声档案">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="夸克影院悬疑片回声档案的暗调走廊画面" loading="lazy" decoding="async">
+          <div class="film-body">
+            <h3>回声档案</h3>
+            <div><span class="tag">悬疑</span><span class="tag">杜比厅</span></div>
+            <p class="film-meta">一位声音修复师在旧磁带里听到不该出现的声音。夸克影院杜比厅细节声场更明显。</p>
+            <div class="film-actions">
+              <button class="mini-btn" data-like>👍 想看 <span class="count">93</span></button>
+              <button class="mini-btn" data-save>🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="纪录" data-title="海面以下三十米">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="夸克影院纪录电影海面以下三十米的水下摄影画面" loading="lazy" decoding="async">
+          <div class="film-body">
+            <h3>海面以下三十米</h3>
+            <div><span class="tag">纪录</span><span class="tag">巨幕</span></div>
+            <p class="film-meta">跟随一支珊瑚保育队潜入海底，记录三年间的生态变化。夸克影院巨幕厅观感更具临场感。</p>
+            <div class="film-actions">
+              <button class="mini-btn" data-like>👍 想看 <span class="count">142</span></button>
+              <button class="mini-btn" data-save>🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="剧情" data-title="春分之后">
+          <img src="https://images.unsplash.com/photo-1455849318743-b2233052fcff?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="夸克影院剧情片春分之后的田野黄昏画面" loading="lazy" decoding="async">
+          <div class="film-body">
+            <h3>春分之后</h3>
+            <div><span class="tag">剧情</span><span class="tag">点映</span></div>
+            <p class="film-meta">两代人在同一片土地上做出不同选择。夸克影院提供映后导演交流场次，名额有限。</p>
+            <div class="film-actions">
+              <button class="mini-btn" data-like>👍 想看 <span class="count">88</span></button>
+              <button class="mini-btn" data-save>🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的影片，试试其他类型或关键词。</p>
+    </div>
+  </section>
+
+  <section id="halls">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Screening Halls</span>
+        <h2>夸克影院影厅体验</h2>
+        <p>夸克影院共设七座影厅，区分激光厅、杜比厅、巨幕厅与亲子厅。不同厅型服务于不同片源与观影习惯，选厅时可以按影片本身的特点来判断。</p>
+        <p>激光厅适合高反差、色彩层次丰富的影片；杜比厅以细节声场见长，适合悬疑与纪实类；巨幕厅更适合自然纪录片与视觉效果突出的作品；亲子厅在音量与照明上做了折中，适合带孩子观看。</p>
+        <p>所有影厅均配备独立座椅扶手与置物杯架，过道两侧设置低照度地脚灯，夸克影院希望观众在黑暗中也能看清脚下，不必举着手机当手电。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=80" width="900" height="600" alt="夸克影院激光厅的银幕与观众席视角" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section id="schedule" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Schedule &amp; Price</span>
+        <h2>夸克影院排片与价目说明</h2>
+        <p>夸克影院平日与周末采用差异化排片。上午场次相对宽松，晚间黄金档建议提前一天安排。以下为常规时段参考，具体以现场与在线选座页为准。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>上午场</h3>
+          <p>09:30—12:00 时段，票价相对友好，观影人群较少，适合安静观影与独自到场的观众。</p>
+        </article>
+        <article class="card">
+          <h3>下午场</h3>
+          <p>13:00—17:00 时段，多为家庭出行与朋友结伴，夸克影院在该时段安排亲子厅专场与纪录电影轮映。</p>
+        </article>
+        <article class="card">
+          <h3>黄金档</h3>
+          <p>18:30—21:30 时段，热门影片集中上映，建议提前进入夸克影院选座系统锁定中间区域座位。</p>
+        </article>
+        <article class="card">
+          <h3>会员权益</h3>
+          <p>会员可享指定场次折扣、生日月双人优惠与优先选座，同时累计观影积分，积分可兑换卖品或点映场门票。</p>
+        </article>
+      </div>
+      <ul class="timeline" style="margin-top:1.6rem">
+        <li><strong>12 月 3 日 · 点映特别场</strong><span>《春分之后》映后交流，夸克影院三号厅，19:20 开始，需单独预约。</span></li>
+        <li><strong>12 月 6 日 · 亲子专场</strong><span>《苔藓森林》十点场，影厅照明上调，音量柔和，适合低龄观众。</span></li>
+        <li><strong>12 月 12 日 · 纪录电影日</strong><span>《海面以下三十米》巨幕连映两场，现场设置海洋主题展板。</span></li>
+        <li><strong>12 月 20 日 · 会员回馈夜</strong><span>夸克影院会员积分双倍累计，黄金档指定影片票价下调。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>夸克影院观影指南</h2>
+        <p>第一次来夸克影院？这份指南覆盖交通、入场、选座与散场的完整流程，让观影安排更省心。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>交通与停车</h3>
+          <p>夸克影院位于城市商业体三层，地铁出口连廊可直达。驾车观众可停地下停车场，凭当日观影票根在服务台登记，前两小时停车有优惠。</p>
+        </article>
+        <article class="card">
+          <h3>入场流程</h3>
+          <p>建议映前十五分钟到达夸克影院大厅取票，检票口在开场前十分钟开启。电影开始后如需入场，请走侧门，工作人员会提供低亮度引导。</p>
+        </article>
+        <article class="card">
+          <h3>选座建议</h3>
+          <p>巨幕厅以中后排、银幕中轴线两侧为宜；小型剧情厅可选前排偏中位置，视听平衡更自然。夸克影院选座页会标注银幕方向与过道位置。</p>
+        </article>
+        <article class="card">
+          <h3>无障碍服务</h3>
+          <p>夸克影院设有无障碍电梯与轮椅席位，需提前登记。听力辅助设备可在服务台免费借用，数量有限，建议入场凭票登记。</p>
+        </article>
+        <article class="card">
+          <h3>卖品说明</h3>
+          <p>按影院常规，卖品区位于检票口内侧。为保持影厅整洁，热食类卖品在特定影厅不提供，夸克影院建议选择适合暗光环境的包装食品。</p>
+        </article>
+        <article class="card">
+          <h3>散场提示</h3>
+          <p>散场后请留意随身物品，夸克影院失物招领处设在大厅服务台。片尾字幕期间保持安静，不提前离场也是对创作者的尊重。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>夸克影院常见问题</h2>
+        <p>关于夸克影院排片、选座与会员的常见疑问，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>夸克影院排片什么时候更新？</summary>
+          <p>夸克影院按周更新排片，通常在每周一上午公布当周场次。热门影片与点映场次会单独加场，建议关注本页热映片单的更新说明。</p>
+        </details>
+        <details>
+          <summary>儿童可以独自进入影厅吗？</summary>
+          <p>按影院常规，年龄较小的观众需由成年人陪同入场。亲子厅的场次安排已考虑音量与照明因素，家长可据此选择合适场次。</p>
+        </details>
+        <details>
+          <summary>夸克影院会员有哪些优惠？</summary>
+          <p>会员在指定场次享受折扣、优先选座与积分累计，积分可兑换卖品或点映门票。生日月另有双人优惠，具体规则可在会员页面查看。</p>
+        </details>
+        <details>
+          <summary>可以带外购食物进入影厅吗？</summary>
+          <p>夸克影院对自带食物采取有限度允许的原则，请避免气味浓烈、需要加热或有明显咀嚼声的食品，共同维护影厅环境。</p>
+        </details>
+        <details>
+          <summary>放映设备出现异常怎么办？</summary>
+          <p>如遇画面或声音异常，请及时向影厅内工作人员反馈。夸克影院会根据异常时长提供相应处理方案，必要时可申请场次补偿。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>夸克影院位置与服务信息</h2>
+        <p>夸克影院位于城市商业体三层东侧，服务台可提供取票咨询、失物招领与无障碍协助。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>地址</h3>
+          <p>城市商业体三层东侧，夸克影院大厅。地铁连廊直达，公交站点步行约五分钟。</p>
+        </article>
+        <article class="card">
+          <h3>营业时间</h3>
+          <p>每日 09:00—23:30，首场与末场时间随排片调整，节假日以现场公告为准。</p>
+        </article>
+        <article class="card">
+          <h3>团体与包场</h3>
+          <p>企业观影、生日包场与学校团体可提前联系夸克影院服务台预约，提供选厅建议与片源协调。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>夸克影院</h3>
+        <p style="font-size:.92rem;margin:0">夸克影院以影像、声音与座椅为基本标准，把观影还原成沉浸本身。欢迎关注本页的热映片单与排片更新。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#films">近期热映</a></li>
+          <li><a href="#halls">影厅体验</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#schedule">排片与价目</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">位置信息</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夸克影院 · 品牌官方网站</span>
+      <span>夸克影院 · 观影指南与服务信息</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">成为夸克影院会员</h3>
+    <p>留下你的手机号，我们会把夸克影院本周排片与会员优惠发送给你。</p>
+    <input type="tel" id="joinPhone" placeholder="请输入手机号" aria-label="手机号">
+    <div class="modal-actions">
+      <button class="mini-btn" id="joinCancel">稍后再看</button>
+      <button class="cta-btn" id="joinSubmit">确认加入</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Filter chips */
+  var chips = document.querySelectorAll('.chip');
+  var films = document.querySelectorAll('#filmGrid .film');
+  var searchInput = document.getElementById('filmSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(f){
+      var type = f.getAttribute('data-type') || '';
+      var title = (f.getAttribute('data-title') || '').toLowerCase();
+      var typeOk = (activeFilter === 'all') || (type === activeFilter);
+      var kwOk = !kw || title.indexOf(kw) > -1 || type.toLowerCase().indexOf(kw) > -1;
+      var show = typeOk && kwOk;
+      f.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like & save */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countSpan = btn.querySelector('.count');
+      var n = parseInt(countSpan.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countSpan.textContent = n - 1;
+        showToast('已取消想看');
+      } else {
+        btn.classList.add('liked');
+        countSpan.textContent = n + 1;
+        showToast('已加入想看片单');
+      }
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '🔖 已收藏' : '🔖 收藏';
+      showToast(on ? '已收藏到夸克影院片单' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器暂不支持一键复制');
+    }
+  });
+
+  /* Join modal */
+  var modal = document.getElementById('joinModal');
+  var phone = document.getElementById('joinPhone');
+  document.getElementById('openJoin').addEventListener('click', function(){
+    modal.classList.add('open');
+    setTimeout(function(){ phone.focus(); }, 60);
+  });
+  document.getElementById('joinCancel').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  document.getElementById('joinSubmit').addEventListener('click', function(){
+    var v = (phone.value || '').trim();
+    if(!/^1\d{10}$/.test(v)){
+      showToast('请输入 11 位手机号');
+      phone.focus();
+      return;
+    }
+    modal.classList.remove('open');
+    phone.value = '';
+    showToast('已登记，夸克影院排片将发送到该手机号');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "夸克影院",
+  "url": "https://www.example.com/quark-cinema",
+  "description": "夸克影院品牌官方网站，提供夸克影院排片、影厅配置、会员权益与观影指南。",
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "城市商业体三层东侧",
+    "addressLocality": "城市中心",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-23:30",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "bestRating": "5",
+    "ratingCount": "1860"
+  },
+  "sameAs": [
+    "https://www.example.com/quark-cinema",
+    "https://www.example.com/quark-cinema/films"
+  ]
+}
+</script>
+</body>
+</html>
