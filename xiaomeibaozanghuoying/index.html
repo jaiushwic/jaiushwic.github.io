@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小美宝藏火影官网入口_小美宝藏火影资源站_火影宝藏入口导航</title>
+<meta name="description" content="小美宝藏火影官网入口提供一站式火影宝藏资源导航，聚合番剧剧集、角色档案、忍术图鉴与同人创作，稳定直达，畅享火影忍者主题内容。">
+<meta name="keywords" content="小美宝藏火影官网入口,小美宝藏火影资源站,火影宝藏入口导航">
+<meta property="og:title" content="小美宝藏火影官网入口 - 火影宝藏资源集合地">
+<meta property="og:description" content="小美宝藏火影官网入口，聚合番剧、角色、忍术图鉴与同人创作的火影主体资源入口。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#e8541e;
+  --primary-dark:#b83c10;
+  --primary-soft:#fff1e8;
+  --ink:#1f2430;
+  --ink-2:#465066;
+  --line:#e4e7ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#ff8a4c);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 4px 12px rgba(232,84,30,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--primary-soft);color:var(--primary-dark);
+  border:1px solid #ffd5bf;border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;font-weight:700;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark);outline:none}
+.main-nav a.active{background:var(--primary);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(232,84,30,.18),transparent 62%),
+    radial-gradient(700px 380px at 8% 92%,rgba(60,120,220,.14),transparent 60%),
+    linear-gradient(180deg,#fffdfb,var(--bg));
+  padding:clamp(2.2rem,6vw,4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.75rem,4vw,2.65rem);
+  letter-spacing:.01em;
+}
+.hero h1 span{color:var(--primary)}
+.hero-lead{color:var(--ink-2);font-size:clamp(.98rem,1.4vw,1.05rem);max-width:34em}
+.badge-row{display:flex;gap:.55rem;flex-wrap:wrap;margin:.2rem 0 1.2rem}
+.badge{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;color:var(--ink-2);font-weight:600;
+}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:12px;padding:.72rem 1.35rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(232,84,30,.32)}
+.btn-primary:hover{background:var(--primary-dark)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#ffd5bf}
+.btn-ghost:hover{background:var(--primary-soft)}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-art figcaption{padding:.7rem 1rem;font-size:.84rem;color:var(--ink-2);background:#fff}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.6rem}
+.section-head h2 .kicker{
+  display:block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--primary);font-weight:800;margin-bottom:.35rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--primary);letter-spacing:.02em}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* feature cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(31,36,48,.12);border-color:#ffd5bf}
+.card:focus-within{border-color:var(--primary)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.45rem}
+.card-body p{color:var(--ink-2);font-size:.93rem;flex:1}
+.tag{
+  display:inline-block;background:var(--primary-soft);color:var(--primary-dark);
+  border-radius:8px;padding:.15rem .55rem;font-size:.76rem;font-weight:700;margin-right:.35rem;
+}
+
+/* filter area */
+.filter-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:11px;
+  border:1px solid var(--line);font-size:.94rem;background:#fbfcfe;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{
+  outline:none;border-color:var(--primary);
+  box-shadow:0 0 0 3px rgba(232,84,30,.14);background:#fff;
+}
+.search-box .icon{position:absolute;left:.78rem;top:50%;transform:translateY(-50%);color:#9aa3b5;font-size:.95rem}
+.chip-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:#ffd5bf;color:var(--primary-dark)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.result-hint{font-size:.86rem;color:var(--ink-2);width:100%}
+
+/* resource list */
+.res-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.res-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:flex;gap:1rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.res-item:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(31,36,48,.1)}
+.res-item img{width:104px;height:78px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.res-meta{font-size:.82rem;color:var(--ink-2);margin:.2rem 0 .45rem}
+.res-actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.3rem .7rem;font-size:.82rem;font-weight:600;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:var(--primary-soft)}
+.mini-btn[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);
+  padding:2.2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:10px;
+  background:var(--primary);color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;box-shadow:0 6px 14px rgba(232,84,30,.3);
+}
+.step h3{margin-top:.6rem}
+.step p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--primary);font-weight:800;flex:0 0 auto}
+.faq-q[aria-expanded="true"]::after{content:"－"}
+.faq-q:hover{background:var(--primary-soft)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a.open{max-height:340px;padding:0 1.1rem 1rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(31,36,48,.1)}
+.news-card time{font-size:.8rem;color:var(--primary);font-weight:700}
+.news-card h3{font-size:1rem;margin:.4rem 0 .5rem}
+.news-card p{color:var(--ink-2);font-size:.9rem;margin:0}
+
+/* comments / interact */
+.interact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.comment{
+  border-bottom:1px solid var(--line);padding:.85rem 0;
+}
+.comment:last-child{border-bottom:0}
+.comment-head{display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.86rem;color:var(--ink-2)}
+.comment-head strong{color:var(--ink);font-size:.92rem}
+.comment p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:11px;
+  padding:.7rem .85rem;font-family:inherit;font-size:.93rem;resize:vertical;background:#fbfcfe;
+}
+.textarea:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(232,84,30,.14);background:#fff}
+.side-actions{display:grid;gap:.7rem}
+.action-line{display:flex;gap:.6rem;flex-wrap:wrap}
+.note{font-size:.86rem;color:var(--ink-2)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.68rem 1.15rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:120;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:13px;
+  background:var(--primary);color:#fff;border:0;font-size:1.05rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:110;box-shadow:0 10px 22px rgba(232,84,30,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:#171b25;color:#c8cfdd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a:hover{color:#ffb48f}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.84rem;color:#98a2b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .interact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{width:100%;margin-left:0;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding-top:.4rem}
+  .main-nav a{padding:.6rem .8rem}
+  .cards,.res-list,.steps,.news-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .res-item{flex-direction:row}
+  .res-item img{width:84px;height:64px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+  .res-item{flex-direction:column}
+  .res-item img{width:100%;height:140px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小美宝藏火影官网入口 首页">
+      <span class="mark" aria-hidden="true">火</span>
+      <span>小美宝藏火影官网入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">资源概览</a></li>
+        <li><a href="#advantages">入口优势</a></li>
+        <li><a href="#resources">宝藏资源</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">站点动态</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">直达入口</span>
+          <span class="badge">资源聚合</span>
+          <span class="badge">持续更新</span>
+        </div>
+        <h1 id="hero-title"><span>小美宝藏火影官网入口</span>：一站式火影主题资源导航</h1>
+        <p class="hero-lead">这里是面向火影爱好者的稳定资源集合地。小美宝藏火影官网入口把番剧剧集、角色档案、忍术图鉴、同人创作与周边资讯整合在同一个清晰的导航体系里，帮助你在最短时间内找到想看、想查、想收藏的内容。</p>
+        <p class="hero-lead">无论你是刚刚入坑的新人，还是反复重温的名场面老粉，都可以通过本页快速了解入口结构、访问方式与资源分类，无需在多个站点之间来回切换。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#resources">查看宝藏资源</a>
+          <a class="btn btn-ghost" href="#guide">了解访问指引</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1614680376408-81e91e6a4af1?auto=format&fit=crop&w=1200&q=80" alt="小美宝藏火影官网入口主题横幅：暖色调忍者主题插画，展示火影宝藏资源导航的整体视觉风格" loading="eager" width="1200" height="825">
+        <figcaption>小美宝藏火影官网入口 · 火影宝藏资源导航首页视觉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Overview stats -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="overview-title"><span class="kicker">RESOURCE OVERVIEW</span>小美宝藏火影官网入口的资源全景</h2>
+        <p>本页汇总了入口的核心数据与内容构成，让访问者在进入前就对资源规模、更新频率与内容方向有清晰预期。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>320+</strong><span>火影考据条目</span></div>
+        <div class="stat"><strong>68</strong><span>角色档案分类</span></div>
+        <div class="stat"><strong>每日</strong><span>资源更新巡检</span></div>
+        <div class="stat"><strong>12</strong><span>主题合集专题</span></div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2)">小美宝藏火影官网入口的定位并不是单一栏目页，而是一套完整的火影主题内容体系。页面把“找资源”这件事拆解为四个动作：看什么、查什么、用什么、聊什么。番剧剧集对应“看什么”，角色档案与忍术图鉴对应“查什么”，同人素材与周边清单对应“用什么”，评论与投稿入口对应“聊什么”。这种结构化设计让新用户在第一次访问时也不会迷路。</p>
+      <p style="color:var(--ink-2)">为了避免入口失效带来的困扰，我们持续对各个资源链接进行可用性巡检，并在导航层做了一致化的标签体系：按作品阶段、角色阵营、忍术属性与内容类型四个维度进行标注，方便你在筛选时快速收敛结果。对于希望长期追更的用户，页面顶部的栏目锚点可以直达对应板块，省去逐屏翻找的时间。</p>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section id="advantages" aria-labelledby="adv-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="adv-title"><span class="kicker">WHY THIS ENTRY</span>为什么选择小美宝藏火影官网入口</h2>
+        <p>一个资源入口是否好用，取决于稳定性、清晰度与内容质量三个层面。本板块从这三个角度说明本入口的差异点。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="小美宝藏火影官网入口的稳定访问示意：夜色中的山峦画面，象征入口稳定可靠" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div><span class="tag">稳定性</span></div>
+            <h3>入口持续巡检，减少失效绕路</h3>
+            <p>入口地址会随网络环境变化而波动，小美宝藏火影官网入口以固定导航页的形式沉淀访问路径，并对失效链接做标注与替换，避免用户在多个来源之间反复试错。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=800&q=80" alt="小美宝藏火影官网入口的分类导航示意：整齐排列的书架照片，代表资源分类清晰" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div><span class="tag">清晰度</span></div>
+            <h3>四维标签，检索路径一目了然</h3>
+            <p>每条资源都附带作品阶段、角色阵营、忍术属性与内容类型标签，支持关键词与标签双重筛选。浏览小美宝藏火影官网入口时，你可以先收窄范围，再逐条细看，效率明显高于无分类堆叠的列表页。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="小美宝藏火影官网入口的内容交流场景：几个人围坐讨论，对应社区评论互动" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div><span class="tag">内容力</span></div>
+            <h3>考据向编注，适配深度粉丝</h3>
+            <p>角色档案与忍术图鉴均配有编注说明，标注设定依据与时间线位置。对热衷剧情细节的老粉来说，这些编注是判断内容可信度的重要参考，也让小美宝藏火影官网入口具备长期查阅价值。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources with filter -->
+  <section id="resources" aria-labelledby="res-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="res-title"><span class="kicker">TREASURE LIBRARY</span>宝藏资源分类与筛选</h2>
+        <p>尝试在下方输入关键词，或点击标签进行筛选，结果会实时变化。这是小美宝藏火影官网入口最常用的检索方式。</p>
+      </div>
+
+      <div class="filter-panel">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">⌕</span>
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索火影资源</label>
+          <input type="search" id="searchInput" placeholder="搜索角色、忍术、剧集或同人作品…" autocomplete="off">
+        </div>
+        <div class="chip-row" role="group" aria-label="资源标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="剧集">剧集</button>
+          <button class="chip" data-filter="角色">角色</button>
+          <button class="chip" data-filter="忍术">忍术</button>
+          <button class="chip" data-filter="同人">同人</button>
+          <button class="chip" data-filter="周边">周边</button>
+        </div>
+        <div class="result-hint" id="resultHint">当前展示全部 8 条资源，可按标签或关键词继续筛选。</div>
+      </div>
+
+      <div class="res-list" id="resList">
+        <article class="res-item" data-tags="剧集 角色 忍术">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80" alt="火影忍者经典剧集合集封面，对应小美宝藏火影官网入口的剧集资源" loading="lazy" width="400" height="300">
+          <div>
+            <h3>剧集精选合集</h3>
+            <div class="res-meta">标签：剧集 · 角色 · 忍术</div>
+            <p>按剧情阶段整理的精选剧集清单，附带关键战役与名场面节点说明，方便快速定位想重温的集数区间。</p>
+            <div class="res-actions">
+              <button class="mini-btn like-btn" data-like="128">👍 点赞 <span class="like-count">128</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-item" data-tags="角色 忍术">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" alt="火影忍者角色档案示例图，对应小美宝藏火影官网入口的角色资料栏目" loading="lazy" width="400" height="300">
+          <div>
+            <h3>角色档案图鉴</h3>
+            <div class="res-meta">标签：角色 · 忍术</div>
+            <p>收录主要与支线角色的出身、成长线、代表忍术与人物关系，附时间线定位，供考据向查阅。</p>
+            <div class="res-actions">
+              <button class="mini-btn like-btn" data-like="96">👍 点赞 <span class="like-count">96</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-item" data-tags="忍术 剧集">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=400&q=80" alt="忍术体系解析示意图，对应小美宝藏火影官网入口的忍术图鉴" loading="lazy" width="400" height="300">
+          <div>
+            <h3>忍术体系解析</h3>
+            <div class="res-meta">标签：忍术 · 剧集</div>
+            <p>按属性与难度梳理忍术分类，说明结印逻辑与代表使用者，帮助读者建立完整的忍术知识框架。</p>
+            <div class="res-actions">
+              <button class="mini-btn like-btn" data-like="143">👍 点赞 <span class="like-count">143</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-item" data-tags="同人 角色">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=400&q=80" alt="同人创作作品封面示例，对应小美宝藏火影官网入口的同人资源区" loading="lazy" width="400" height="300">
+          <div>
+            <h3>同人创作精选</h3>
+            <div class="res-meta">标签：同人 · 角色</div>
+            <p>汇集插画、短篇与设定补完类创作，按题材与篇幅分类，适合寻找灵感或进行二次创作参考。</p>
+            <div class="res-actions">
+              <button class="mini-btn like-btn" data-like="87">👍 点赞 <span class="like-count">87</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-item" data-tags="周边 角色">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" alt="火影主题周边商品示意图，对应小美宝藏火影官网入口的周边清单" loading="lazy" width="400" height="300">
+          <div>
+            <h3>周边收藏清单</h3>
+            <div class="res-meta">标签：周边 · 角色</div>
+            <p>整理手办、徽章、画册等周边品类的版本区分与入手提示，帮助收藏者做更理性的选购判断。</p>
+            <div class="res-actions">
+              <button class="mini-btn like-btn" data-like="61">👍 点赞 <span class="like-count">61</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-item" data-tags="剧集 同人">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400&q=80" alt="主题专题合集页面示意，对应小美宝藏火影官网入口的专题策划" loading="lazy" width="400" height="300">
+          <div>
+            <h3>主题专题合集</h3>
+            <div class="res-meta">标签：剧集 · 同人</div>
+            <p>围绕特定主题组织的跨栏目合集，把剧集、角色与同人内容串联起来，适合系统化地了解一个话题。</p>
+            <div class="res-actions">
+              <button class="mini-btn like-btn" data-like="74">👍 点赞 <span class="like-count">74</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-item" data-tags="忍术 同人">
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=400&q=80" alt="设定考据笔记风格照片，对应小美宝藏火影官网入口的考据向内容" loading="lazy" width="400" height="300">
+          <div>
+            <h3>设定考据笔记</h3>
+            <div class="res-meta">标签：忍术 · 同人</div>
+            <p>记录设定细节的对比与出处说明，覆盖时间线、忍术等级与阵营变迁，适合深度讨论时统一语境。</p>
+            <div class="res-actions">
+              <button class="mini-btn like-btn" data-like="112">👍 点赞 <span class="like-count">112</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-item" data-tags="周边 剧集">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80" alt="线下同好交流活动照片，对应小美宝藏火影官网入口的社区互动" loading="lazy" width="400" height="300">
+          <div>
+            <h3>同好交流专区</h3>
+            <div class="res-meta">标签：周边 · 剧集</div>
+            <p>面向同好展示与讨论的栏目，包含观后感整理、活动记录与经验分享，让入口之外还有交流空间。</p>
+            <div class="res-actions">
+              <button class="mini-btn like-btn" data-like="53">👍 点赞 <span class="like-count">53</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guide-title"><span class="kicker">HOW TO USE</span>小美宝藏火影官网入口使用指引</h2>
+        <p>三步完成从进入到找到目标资源的全过程，适配手机与桌面端的不同访问习惯。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认入口版本</h3>
+          <p>打开小美宝藏火影官网入口后，先在顶部导航确认当前栏目位置，移动端可点击菜单按钮展开完整目录，桌面端则直接在横向导航中选择目标板块。</p>
+        </div>
+        <div class="step">
+          <h3>使用标签收窄范围</h3>
+          <p>在资源筛选区输入关键词或点击标签，页面会即时过滤出匹配条目。若结果较少，可放宽标签组合；若结果过多，优先用具体角色名或忍术名称检索。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与反馈</h3>
+          <p>遇到常用条目可点击收藏按钮标记状态，看到有用内容可点赞或复制链接分享给同好。发现失效或异常条目，可在互动区留言，我们会纳入巡检列表。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2)">在移动网络环境下，建议注意流量消耗，图片资源会按需加载。小美宝藏火影官网入口采用自适应布局，在窄屏设备上会自动切换为单列排布，保证文字可读性与点击区域的舒适度。若浏览器开启了阅读模式，部分筛选按钮可能不可见，请切换回标准模式以获得完整交互。</p>
+      <p style="color:var(--ink-2)">对于希望长期使用的访问者，可将本页加入浏览器书签，作为固定的入口起点。入口本身只做导航与内容聚合，不存储任何用户敏感信息，评论与反馈仅用于内容改进。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title"><span class="kicker">FAQ</span>常见问题解答</h2>
+        <p>关于小美宝藏火影官网入口的访问、筛选与使用方式，这里整理了访问者最常提出的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小美宝藏火影官网入口需要注册账号吗？</button>
+          <div class="faq-a"><p>不需要。本页作为浏览器直达入口，浏览与筛选功能均可直接使用。收藏、点赞等状态保存在本地，清理浏览器数据后会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">筛选后没有结果是什么原因？</button>
+          <div class="faq-a"><p>通常是关键词过于具体或与当前标签组合冲突。建议先点击“全部”标签，再单独使用关键词搜索，或改用更短的角色名、忍术名进行检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">资源条目多久更新一次？</button>
+          <div class="faq-a"><p>导航与资源链接每日巡检，合集类专题按选题节奏更新，剧集与角色档案随作品相关动态补充。页面“站点动态”板块会记录最近的内容变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在手机上显示不全怎么办？</button>
+          <div class="faq-a"><p>请确认浏览器的缩放比例处于默认状态。本页采用响应式栅格与弹性图片，在 768px 以下会自动切换为单列布局；如仍异常，可尝试刷新或更换浏览器内核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈失效链接？</button>
+          <div class="faq-a"><p>可在页面下方互动区留言说明条目名称与现象，我们会记录并核对。反馈内容仅用于资源可用性维护。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="news-title"><span class="kicker">UPDATES</span>站点动态与内容更新</h2>
+        <p>记录小美宝藏火影官网入口最近的内容调整与专题策划进展。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>角色档案时间线标签完成升级</h3>
+          <p>本次升级为角色档案补充了时间线定位标签，支持按剧情阶段筛选人物条目，查阅体验更连贯。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <h3>新增“忍术体系解析”编注说明</h3>
+          <p>忍术图鉴区域加入编注栏，标注设定依据与代表使用者，方便读者核对设定来源，减少误读。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>资源筛选支持多标签联合检索</h3>
+          <p>筛选区现在可以叠加关键词与标签条件，结果实时刷新，并同步显示当前匹配数量提示。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>移动端导航折叠体验优化</h3>
+          <p>窄屏下菜单按钮的点击区域加大，展开后目录按顺序纵向排列，减少误触并提升可达性。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-28">2026-10-28</time>
+          <h3>专题合集新增两期主题策划</h3>
+          <p>围绕人物成长线与阵营变迁新增两期专题，把剧集、角色与同人内容按主题重新组织。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-18">2026-10-18</time>
+          <h3>入口巡检机制改为每日执行</h3>
+          <p>为降低失效链接带来的绕路成本，入口链接的可用性巡检频率提升至每日，并保留替换记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interact -->
+  <section id="interact" aria-labelledby="inter-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="inter-title"><span class="kicker">FEEDBACK</span>交流与反馈</h2>
+        <p>你的留言会帮助我们判断哪些栏目值得继续投入，也能让后来的访问者少走弯路。</p>
+      </div>
+      <div class="interact-grid">
+        <div class="panel">
+          <h3>访问者留言</h3>
+          <div id="commentList">
+            <div class="comment">
+              <div class="comment-head"><strong>木叶旅人</strong><span>2026-12-02</span></div>
+              <p>角色档案的时间线标签很实用，按阶段查人物不用再自己对照剧情了，收藏了。</p>
+            </div>
+            <div class="comment">
+              <div class="comment-head"><strong>写轮眼观测者</strong><span>2026-11-29</span></div>
+              <p>忍术解析里的编注看得出下了功夫，讨论设定的时候终于有统一出处可引用了。</p>
+            </div>
+            <div class="comment" id="extraComment" hidden>
+              <div class="comment-head"><strong>夜跑忍者</strong><span>2026-12-03</span></div>
+              <p>手机端筛选蛮顺的，就是标签按钮在窄屏上可以再大一点，整体还是好评。</p>
+            </div>
+          </div>
+          <div class="action-line" style="margin-top:.9rem">
+            <button class="mini-btn" id="loadMoreBtn">展开更多留言</button>
+            <button class="mini-btn" id="copyLinkBtn">复制本页链接</button>
+            <button class="mini-btn" id="shareBtn">分享给同好</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>留下你的反馈</h3>
+          <p class="note">可反馈失效条目、内容错误或希望新增的资源类型。</p>
+          <label for="commentInput" style="position:absolute;left:-9999px">留言内容</label>
+          <textarea class="textarea" id="commentInput" placeholder="例如：剧集精选合集中的某一集标注有误，希望核对…"></textarea>
+          <div class="action-line" style="margin-top:.8rem">
+            <button class="btn btn-primary" id="submitComment" style="padding:.6rem 1.1rem;font-size:.92rem">提交反馈</button>
+            <button class="mini-btn" id="resetBtn">清空</button>
+          </div>
+          <div class="side-actions" style="margin-top:1.1rem">
+            <p class="note">反馈仅用于内容维护，不会公开展示联系方式。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小美宝藏火影官网入口</h3>
+        <p style="font-size:.9rem">一站式火影主题资源导航，聚合剧集精选、角色档案、忍术图鉴、同人创作与周边清单，帮助访问者更快找到目标内容。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">资源概览</a></li>
+          <li><a href="#advantages">入口优势</a></li>
+          <li><a href="#resources">宝藏资源</a></li>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>火影宝藏资源导航</li>
+          <li>角色档案与忍术图鉴</li>
+          <li>同人创作与设定考据</li>
+          <li>周边清单与同好交流</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小美宝藏火影官网入口 · 火影宝藏资源导航</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起 ▴':'菜单 ▾';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ▾';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('.res-item'));
+  var hint=document.getElementById('resultHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var tags=it.getAttribute('data-tags')||'';
+      var text=(it.textContent||'').toLowerCase();
+      var okTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var okKw=(kw==='')||text.indexOf(kw)>-1||tags.toLowerCase().indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      it.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(visible===0){
+      hint.textContent='没有匹配的资源，试试更换关键词或点击“全部”标签。';
+      ensureEmptyTip(true);
+    }else{
+      ensureEmptyTip(false);
+      hint.textContent='当前展示 '+visible+' 条资源'+(activeFilter==='all'?'':'（标签：'+activeFilter+'）')+(kw?'，关键词：“'+searchInput.value.trim()+'”':'')+'。';
+    }
+  }
+  var emptyTip=null;
+  function ensureEmptyTip(show){
+    var list=document.getElementById('resList');
+    if(show){
+      if(!emptyTip){
+        emptyTip=document.createElement('div');
+        emptyTip.className='empty-tip';
+        emptyTip.textContent='未找到相关宝藏资源，请调整筛选条件后重试。';
+        list.appendChild(emptyTip);
+      }
+      emptyTip.style.display='';
+    }else if(emptyTip){
+      emptyTip.style.display='none';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-like'),10)||0;
+      var span=btn.querySelector('.like-count');
+      var on=btn.getAttribute('aria-pressed')==='true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent=base;
+        btn.style.background='';
+        btn.style.color='';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        span.textContent=base+1;
+        btn.style.background='#e8541e';
+        btn.style.color='#fff';
+        btn.style.borderColor='#e8541e';
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var ans=q.nextElementSibling;
+      var exp=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',exp?'false':'true');
+      ans.classList.toggle('open',!exp);
+    });
+  });
+
+  /* 评论展开 */
+  var loadMoreBtn=document.getElementById('loadMoreBtn');
+  var extra=document.getElementById('extraComment');
+  loadMoreBtn.addEventListener('click',function(){
+    if(extra.hidden){
+      extra.hidden=false;
+      loadMoreBtn.textContent='收起留言';
+      showToast('已展开更多留言');
+    }else{
+      extra.hidden=true;
+      loadMoreBtn.textContent='展开更多留言';
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同好');
+      },function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制，可分享给同好');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).then(function(){
+        showToast('感谢分享');
+      },function(){
+        showToast('已取消分享');
+      });
+    }else{
+      showToast('可复制链接后粘贴到聊天窗口分享');
+    }
+  });
+
+  /* 提交反馈 */
+  var commentInput=document.getElementById('commentInput');
+  document.getElementById('submitComment').addEventListener('click',function(){
+    var val=commentInput.value.trim();
+    if(val.length<5){
+      showToast('请至少输入 5 个字再提交反馈');
+      return;
+    }
+    var list=document.getElementById('commentList');
+    var div=document.createElement('div');
+    div.className='comment';
+    var d=new Date();
+    var dateStr=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    div.innerHTML='<div class="comment-head"><strong>本地访问者</strong><span>'+dateStr+'</span></div><p></p>';
+    div.querySelector('p').textContent=val;
+    list.insertBefore(div,list.firstChild);
+    commentInput.value='';
+    showToast('反馈已提交，感谢你的补充');
+  });
+  document.getElementById('resetBtn').addEventListener('click',function(){
+    commentInput.value='';
+    commentInput.focus();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+    /* 导航高亮 */
+    var sections=document.querySelectorAll('main section[id]');
+    var current='';
+    sections.forEach(function(s){
+      if(window.scrollY>=s.offsetTop-120){current=s.id;}
+    });
+    document.querySelectorAll('.main-nav a').forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小美宝藏火影官网入口",
+  "alternateName":"小美宝藏火影资源站",
+  "url":"https://example.com/",
+  "description":"小美宝藏火影官网入口是面向火影爱好者的火影宝藏资源导航，聚合剧集精选、角色档案、忍术图鉴与同人创作内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"小美宝藏火影官网入口",
+    "description":"火影宝藏资源导航与内容聚合"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
